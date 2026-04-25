@@ -28,6 +28,23 @@ Key components:
 - `checkDraw()`: Determines if the game is a draw
 - `resetGame()`: Resets the game state
 
+## Version Control Workflow
+
+This repository uses Git for version control and is hosted on GitHub. When making changes to the codebase, follow these steps:
+
+1. Make your changes to the files
+2. Stage your changes with `git add .` or `git add <specific-files>`
+3. Commit your changes with a clear, descriptive commit message:
+   ```
+   git commit -m "Description of changes made"
+   ```
+4. Push your changes to GitHub regularly with:
+   ```
+   git push
+   ```
+
+Commit messages should be concise but descriptive, focusing on what was changed and why. Good commit messages help track the evolution of the project and make it easier to revert to specific points in history if needed.
+
 ## Common Development Tasks
 
 ### Modifying Game Logic
